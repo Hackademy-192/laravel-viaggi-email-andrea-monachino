@@ -1,0 +1,15 @@
+.header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url(/media/header.svg);
+    background-position: center;
+    background-size: cover;
+}
+
+.logo {
+    color: #ff6b4a;
+    font-weight: bold;
+}
+
+.custom-img {
+    height: 350px;
+    object-fit: cover;
+}
